@@ -25,4 +25,4 @@ Welcome to the TP3-INGSOFT3 wiki!
 
 **Auditoría de Configuración:** Proceso formal de revisión y verificación periódica que se realiza para garantizar la integridad, consistencia y trazabilidad de los elementos de configuración y sus líneas base asociadas. Las auditorías de configuración detectan y reportan cualquier discrepancia o desviación respecto a los estándares, políticas y procedimientos establecidos en el Plan de Gestión de Configuración.
 
-**Programación Extrema (XP o Extreme Programming):** Es una metodología ágil de desarrollo de software que se centra en la simplicidad, la comunicación y la retroalimentación continua del clienteee
+**Programación Extrema (XP o Extreme Programming):** Es una metodología ágil de desarrollo de software que se centra en la simplicidad, la comunicación y la retroalimentación continua del cliente
