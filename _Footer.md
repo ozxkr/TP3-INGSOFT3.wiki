@@ -1,1 +1,1 @@
- Proximamnete se seguran añadiendo terminos según se requiera
+ Proximamnete se seguiran añadiendo términos según se requiera
