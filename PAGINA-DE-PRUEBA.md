@@ -1,7 +1,18 @@
-* hola esta es una de bla bla bla1. 
-1. 
+ # Documento Principal
 
+En este documento, vamos a hablar sobre varias cosas.
 
-[HOLAA](https://github.com/ozxkr/TP3-INGSOFT3/wiki/GLOSARIO%E2%80%90ORIENTADO-A-XP#glosario-de-gesti%C3%B3n-de-configuraci%C3%B3n-en-xp#Línea Base (Baseline))
+## Índice
+- [Introducción](#introducción)
+- [Sección Destino](#sección-destino)
+
+## Introducción
+Este es el contenido de la introducción.
+
+## Sección Destino
+Aquí está el contenido de la sección a la que queremos referenciar.
+
+[Ir a Introducción](#introducción)
+
 1. yy
 # ## ### 
