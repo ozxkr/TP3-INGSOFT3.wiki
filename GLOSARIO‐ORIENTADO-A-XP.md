@@ -1,5 +1,16 @@
 ## Glosario de Gestión de Configuración en XP
 
+### Índice
+1. [Ítem de Configuración (CI)](#1-ítem-de-configuración-ci)
+2. [Control de Versiones](#2-control-de-versiones)
+3. [Integración Continua (Continuous Integration)](#3-integración-continua-continuous-integration)
+4. [Entrega Continua (Continuous Delivery)](#4-entrega-continua-continuous-delivery)
+5. [Auditoría de Configuración](#5-auditoría-de-configuración)
+6. [Línea Base (Baseline)](#6-línea-base-baseline)
+7. [Refactorización (Refactoring)](#7-refactorización-refactoring)
+8. [Pruebas Unitarias (Unit Testing)](#8-pruebas-unitarias-unit-testing)
+9. [Historias de Usuario (User Stories)](#9-historias-de-usuario-user-stories)
+
 ### 1. Ítem de Configuración (CI)
 - **XP**: En XP, los CIs son los componentes específicos del software que están bajo control de la configuración. [Pueden incluir código fuente, pruebas unitarias, documentación y configuraciones](https://www.sinnaps.com/blog-gestion-proyectos/metodologia-xp).
 - **Orientación a XP**: Los CIs son esenciales para garantizar la calidad y la trazabilidad del software en XP. Cada CI debe estar bajo control y ser gestionado adecuadamente.
