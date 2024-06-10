@@ -15,7 +15,7 @@
 - **XP**: En XP, los CIs son los componentes específicos del software que están bajo control de la configuración. [Pueden incluir código fuente, pruebas unitarias, documentación y configuraciones](https://www.sinnaps.com/blog-gestion-proyectos/metodologia-xp).
 - **Orientación a XP**: Los CIs son esenciales para garantizar la calidad y la trazabilidad del software en XP. Cada CI debe estar bajo control y ser gestionado adecuadamente.
 
-## 2. Control de Versiones
+### 2. Control de Versiones
 - **XP**: El control de versiones es crucial en XP para rastrear cambios en el código fuente y las pruebas. [Herramientas como Git o Subversion se utilizan para gestionar las versiones](https://www.sinnaps.com/blog-gestion-proyectos/metodologia-xp).
 - **Orientación a XP**: La colaboración en parejas y la entrega continua requieren un control de versiones eficiente.
 
