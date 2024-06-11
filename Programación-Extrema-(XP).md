@@ -1,4 +1,6 @@
-# Índice
+# Glosario de Gestión de Configuración en XP
+
+### Índice
 1. [Roles](#roles)
    - [Programador (Developer)](#programador-developer)
    - [Cliente (Customer)](#cliente-customer)
@@ -6,6 +8,15 @@
    - [Tracker](#tracker)
    - [Consultor (Consultant)](#consultor-consultant)
    - [Gestor (Big Boss)](#gestor-big-boss)
+2. [Características XP](#características-xp)
+   - [Desarrollo Iterativo e Incremental](#desarrollo-iterativo-e-incremental)
+   - [Pruebas Unitarias Continuas](#pruebas-unitarias-continuas)
+   - [Programación en Parejas (Pair Programming)](#programación-en-parejas-pair-programming)
+   - [Integración del Equipo de Programación con el Cliente](#integración-del-equipo-de-programación-con-el-cliente)
+   - [Corrección de Todos los Errores](#corrección-de-todos-los-errores)
+   - [Refactorización del Código](#refactorización-del-código)
+   - [Propiedad del Código Compartida](#propiedad-del-código-compartida)
+   - [Simplicidad en el Código](#simplicidad-en-el-código)
 
 # En Programación Extrema (XP)
 
@@ -38,3 +49,37 @@ Es un miembro externo al equipo que brinda conocimientos especializados en área
 Es el vínculo entre el equipo y la organización. Protege al equipo de influencias externas y proporciona recursos necesarios.
 
 Estos roles tienen responsabilidades específicas y trabajan juntos para lograr un desarrollo de software de alta calidad siguiendo los principios y prácticas de Programación Extrema.
+
+## Características XP
+
+### Desarrollo Iterativo e Incremental
+
+XP se basa en pequeñas mejoras continuas, una tras otra. El software evoluciona gradualmente a lo largo del tiempo.
+
+### Pruebas Unitarias Continuas
+
+Las pruebas unitarias se realizan de manera frecuente y automatizada. Esto garantiza que el código funcione correctamente y que los cambios no introduzcan errores.
+
+### Programación en Parejas (Pair Programming)
+
+Los desarrolladores trabajan en parejas, revisando y discutiendo el código mientras lo escriben. Esto mejora la calidad y el entendimiento del código.
+
+### Integración del Equipo de Programación con el Cliente
+
+La comunicación constante con el cliente es esencial. El equipo se adapta rápidamente a los cambios y recibe retroalimentación directa.
+
+### Corrección de Todos los Errores
+
+XP no permite dejar errores sin resolver. Cada defecto se aborda de inmediato para mantener la calidad del software.
+
+### Refactorización del Código
+
+Se mejora la estructura interna del código sin cambiar su comportamiento externo. La refactorización es una práctica constante.
+
+### Propiedad del Código Compartida
+
+Todos los miembros del equipo son responsables del código. No hay “dueños” individuales, lo que fomenta la colaboración.
+
+### Simplicidad en el Código
+
+XP valora la simplicidad. El código debe ser claro, legible y sin complejidades innecesarias.
