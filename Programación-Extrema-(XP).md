@@ -9,7 +9,7 @@
 
 # En Programación Extrema (XP)
 
-En Programación Extrema (XP) o Extreme Programming, se definen varios roles clave para el equipo de desarrollo:
+En Programación Extrema ([XP](https://github.com/ozxkr/TP3-INGSOFT3/wiki/GLOSARIO%E2%80%90ORIENTADO-A-XP#10-programaci%C3%B3n-extrema-xp)) o Extreme Programming, se definen varios roles clave para el equipo de desarrollo:
 
 ## Roles
 
