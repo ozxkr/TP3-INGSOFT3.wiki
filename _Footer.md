@@ -1,1 +1,1 @@
- Proximamnete se seguiran añadiendo términos según se requiera
+PAGINA DE INICIO DE LA WIKI, ING DE SOFT 3
