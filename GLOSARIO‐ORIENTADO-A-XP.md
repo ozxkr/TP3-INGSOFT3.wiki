@@ -12,7 +12,7 @@
 9. [Historias de Usuario (User Stories)](#9-historias-de-usuario-user-stories)
 
 ### 1. Ítem de Configuración (CI)
-- **XP**: En XP, los CIs son los componentes específicos del software que están bajo control de la configuración. [Pueden incluir código fuente, pruebas unitarias, documentación y configuraciones](https://www.sinnaps.com/blog-gestion-proyectos/metodologia-xp).
+- **XP**: En XP, los CIs son los componentes específicos del software que están bajo control de la configuración.Pueden incluir código fuente, pruebas unitarias, documentación y configuraciones.
 - **Orientación a XP**: Los CIs son esenciales para garantizar la calidad y la trazabilidad del software en XP. Cada CI debe estar bajo control y ser gestionado adecuadamente.
 
 ### 2. Control de Versiones
