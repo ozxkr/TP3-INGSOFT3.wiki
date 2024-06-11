@@ -3,6 +3,7 @@
 ### Índice
 1. [Roles](#roles)
    - [Programador (Developer)](#programador-developer)
+   - [Probador(Tester)](#Probador-Tester)
    - [Cliente (Customer)](#cliente-customer)
    - [Entrenador (Coach)](#entrenador-coach)
    - [Tracker](#tracker)
@@ -27,6 +28,14 @@ En Programación Extrema ([XP](https://github.com/ozxkr/TP3-INGSOFT3/wiki/GLOSAR
 ### Programador (Developer)
 
 Son los encargados de escribir el código que implementa las historias de usuario. Trabajan en parejas y realizan integración continua del código.
+
+### Probador(Tester)
+
+En la metodología XP (Programación Extrema), si bien los programadores asumen una gran responsabilidad en las pruebas unitarias, el papel del Tester se centra principalmente en colaborar con el Cliente. Su función primordial consiste en brindar asesoramiento y asistencia al Cliente en la selección y redacción de las pruebas funcionales que validarán el cumplimiento de los requisitos desde la perspectiva de usuario final.
+
+
+Son los encargados de escribir el código que implementa las historias de usuario. Trabajan en parejas y realizan integración continua del código.
+
 
 ### Cliente (Customer)
 
