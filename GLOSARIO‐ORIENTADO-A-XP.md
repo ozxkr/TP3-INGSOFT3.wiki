@@ -10,7 +10,7 @@
 7. [Refactorización (Refactoring)](#7-refactorización-refactoring)
 8. [Pruebas Unitarias (Unit Testing)](#8-pruebas-unitarias-unit-testing)
 9. [Historias de Usuario (User Stories)](#9-historias-de-usuario-user-stories)
-10. [Programación Extrema (XP o Extreme Programming)](#10Programación-Extrema-(XP o Extreme Programming))
+10.[Programación Extrema (XP o Extreme Programming)](#10Programación-Extrema-(XP o Extreme Programming))
 
 ### 1. Ítem de Configuración (CI)
 - **XP**: En XP, los CIs son los componentes específicos del software que están bajo control de la configuración.Pueden incluir código fuente, pruebas unitarias, documentación y configuraciones.
