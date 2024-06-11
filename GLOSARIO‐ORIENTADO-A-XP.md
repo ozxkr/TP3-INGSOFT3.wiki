@@ -10,7 +10,7 @@
 7. [Refactorización (Refactoring)](#7-refactorización-refactoring)
 8. [Pruebas Unitarias (Unit Testing)](#8-pruebas-unitarias-unit-testing)
 9. [Historias de Usuario (User Stories)](#9-historias-de-usuario-user-stories)
-10.[Programación Extrema (XP o Extreme Programming)](#10Programación-Extrema-(XP o Extreme Programming))
+10. [Programación Extrema (XP)](#10-Programación-Extrema-XP)
 
 ### 1. Ítem de Configuración (CI)
 - **XP**: En XP, los CIs son los componentes específicos del software que están bajo control de la configuración.Pueden incluir código fuente, pruebas unitarias, documentación y configuraciones.
@@ -48,4 +48,5 @@
 - **XP**: Las historias de usuario son descripciones breves de las funcionalidades desde la perspectiva del usuario. [Ayudan a definir los requisitos y prioridades](https://asana.com/es/resources/extreme-programming-xp).
 - **Orientación a XP**: Las historias de usuario son la base para planificar y estimar el trabajo en XP. Cada historia representa una funcionalidad específica que se debe implementar.
 
-### 10. Programación Extrema (XP o Extreme Programming):Es una metodología ágil de desarrollo de software que se centra en la simplicidad, la comunicación y la retroalimentación continua del cliente
+### 10. Programación Extrema (XP)
+- Es una metodología ágil de desarrollo de software que se centra en la simplicidad, la comunicación y la retroalimentación continua del cliente
