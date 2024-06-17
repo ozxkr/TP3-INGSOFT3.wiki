@@ -13,8 +13,8 @@
 10. [Programación Extrema (XP)](#10-programación-extrema-xp)
 
 ### 1. Ítem de Configuración (CI)
-- **[XP]**: En [XP](#10-programación-extrema-xp), los [CIs](#1-ítem-de-configuración-ci) son los componentes específicos del software que están bajo control de la configuración. Pueden incluir código fuente, pruebas unitarias, documentación y configuraciones.
-- **Orientación a [XP]**: Los [CIs](#1-ítem-de-configuración-ci) son esenciales para garantizar la calidad y la trazabilidad del software en [XP](#10-programación-extrema-xp). Cada CI debe estar bajo control y ser gestionado adecuadamente.
+- **[XP]**: En [XP](#10-programación-extrema-xp), los CIs son los componentes específicos del software que están bajo control de la configuración. Pueden incluir código fuente, pruebas unitarias, documentación y configuraciones.
+- **Orientación a [XP]**: Los CIs son esenciales para garantizar la calidad y la trazabilidad del software en [XP](#10-programación-extrema-xp). Cada CI debe estar bajo control y ser gestionado adecuadamente.
 
 ### 2. Control de Versiones
 - **[XP]**: El control de versiones es crucial en [XP](#10-programación-extrema-xp) para rastrear cambios en el código fuente y las pruebas. 
